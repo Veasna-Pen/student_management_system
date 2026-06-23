@@ -5,52 +5,51 @@
                 <div class="max-w-md mx-auto bg-white rounded-lg overflow-hidden md:max-w-xl">
                     <div class="md:flex">
                         <div class="w-full px-6 py-8 md:p-8">
-                            <h2 class="text-2xl font-bold text-gray-800">Checkout</h2>
-                            <p class="mt-4 text-gray-600">Please fill out the form below to complete your purchase.</p>
-                            <form class="mt-6">
+                            <h2 class="text-2xl font-bold text-gray-800">Create Room</h2>
+                            <p class="mt-4 text-gray-600">Please fill out the form below to create a new room.</p>
+                            <form class="mt-6" method="POST" action="/rooms">
+                                @csrf
+
                                 <div class="mb-6">
                                     <label class="block text-gray-800 font-bold mb-2" for="name">
-                                        Name
+                                        Room Name
                                     </label>
                                     <input
                                         class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
-                                        id="name" type="text" placeholder="John Doe">
+                                        name="name" type="text" placeholder="enter room name">
                                 </div>
+
                                 <div class="mb-6">
-                                    <label class="block text-gray-800 font-bold mb-2" for="email">
-                                        Email
+                                    <label class="block text-gray-800 font-bold mb-2" for="description">
+                                        Description
                                     </label>
                                     <input
                                         class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
-                                        id="email" type="email" placeholder="johndoe@example.com">
+                                        name="description" type="text" placeholder="enter description">
                                 </div>
+
                                 <div class="mb-6">
-                                    <label class="block text-gray-800 font-bold mb-2" for="card_number">
-                                        Card Number
+                                    <label class="block text-gray-800 font-bold mb-2" for="description">
+                                        Floor
                                     </label>
                                     <input
                                         class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
-                                        id="card_number" type="text" placeholder="**** **** **** 1234">
+                                        name="floor" type="text" placeholder="enter floor">
                                 </div>
+
                                 <div class="mb-6">
-                                    <label class="block text-gray-800 font-bold mb-2" for="expiration_date">
-                                        Expiration Date
+                                    <label class="block text-gray-800 font-bold mb-2" for="description">
+                                        Capacity
                                     </label>
                                     <input
                                         class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
-                                        id="expiration_date" type="text" placeholder="MM / YY">
+                                        name="capacity" type="text" placeholder="enter capacity">
                                 </div>
-                                <div class="mb-6">
-                                    <label class="block text-gray-800 font-bold mb-2" for="cvv">
-                                        CVV
-                                    </label>
-                                    <input
-                                        class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
-                                        id="cvv" type="text" placeholder="***">
-                                </div>
+
+
                                 <button
                                     class="bg-indigo-500 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline"
-                                    type="button">
+                                    type="submit">
                                     Submit
                                 </button>
                             </form>
