@@ -27,15 +27,16 @@
             </div>
 
             <nav class="flex-1 px-4 py-6 space-y-2">
-                <a href="{{ route('dashboard') }}" class="block px-4 py-3 rounded-lg bg-slate-800 hover:bg-slate-700">
+                <a href="{{ route('dashboard') }}" class="{{ request()->routeIs('dashboard') ? 'bg-slate-700' : '' }} block px-4 py-3 rounded-lg hover:bg-slate-700">
                     Dashboard
                 </a>
 
-                <a href="/students" class="block px-4 py-3 rounded-lg hover:bg-slate-800">
+                <a href="{{ route('students') }}" class="{{ request()->routeIs('students') ? 'bg-slate-700' : '' }} block px-4 py-3 rounded-lg hover:bg-slate-700">
                     Students
                 </a>
 
-                <a href="/rooms" class="block px-4 py-3 rounded-lg hover:bg-slate-800">
+
+                <a href="{{ route('rooms') }}" class="{{ request()->routeIs('rooms') ? 'bg-slate-700' : '' }} block px-4 py-3 rounded-lg hover:bg-slate-700">
                     Rooms
                 </a>
             </nav>
@@ -54,7 +55,7 @@
 
                 <div class="flex items-center gap-4">
                     <span class="text-gray-600">
-                     Hi,  {{ Auth::user()->name }} 
+                        Hi, {{ Auth::user()->name }}
                     </span>
 
                     <form method="POST" action="{{ route('logout') }}">
